@@ -1,6 +1,13 @@
 # Yukis_Army_knife
 
-# コンセプト
+
+## ダウンロードはこちらから（リリースページ）
+
+https://github.com/yukisakura001/Yukis_Army_knife/releases
+
+
+
+## コンセプト
 
 Yukis Army knifeは **「簡単なことを簡単に実行する」** というコンセプトで、高機能ではなく小機能の集合体のようなソフトとして開発しました。
 
@@ -9,41 +16,38 @@ windowsには便利なフリーソフトが多数あり、自分もそれらを�
 自分はまだプログラミング初心者であり、GUIを扱うのもこれが初めてであったため拙いUIですが、出来る限り便利なソフトを目指していくのでぜひ使ってみてください。
 
 
-# ダウンロード先
-
-https://github.com/yukisakura001/Yukis_Army_knife/releases
 
 
+## 起動方法
 
-# 起動方法
-
-## 導入方法（動画）
+### 導入方法（動画）
 
 (注意）ダウンロード元がGitHubのリリースページに変更されています。下に書いてある導入方法を参考にしてください。
 
 [![タイトル画像](https://img.youtube.com/vi/JaMv4i3zlFk/0.jpg)](https://www.youtube.com/watch?v=JaMv4i3zlFk)
 
-## インストーラー版
+### インストーラー版：
 
 **Yukis_Army_knife_Installer.exeをダウンロードし、ダブルクリックすることでインストールできます。**
 
-**ver5.0以前と以後では互換性がないため、一度アンインストールしてから新バージョンをインストールしてください。**
+ver5.0以前と以後では互換性がないため、一度アンインストールしてから新バージョンをインストールしてください。
 
 セキュリティソフトに引っかかった場合は各自対処するか、ポータブル版を使ってください
 
 
 
-## ポータブル版
+### ポータブル版：
 
-**Yukis_Army_knife_portable.zipを解答し、フォルダの中に含まれているYukis_Army_knife.exeを実行すれば起動できます。**
+Yukis_Army_knife_portable.zipを解答し、フォルダの中に含まれているYukis_Army_knife.exeを実行すれば起動できます。
 
 
 
-## シングルファイル版
+
+### シングルファイル版：
 
 実行ファイルと設定フォルダのみで構成されるポータブル版です、β版なのでご注意ください
 
-**Yukis_Army_knife_single.zipを解答し、フォルダの中に含まれているYukis_Army_knife.exeを実行すれば起動できます。**
+Yukis_Army_knife_single.zipを解答し、フォルダの中に含まれているYukis_Army_knife.exeを実行すれば起動できます。
 
 
 
@@ -56,8 +60,9 @@ https://github.com/yukisakura001/Yukis_Army_knife/releases
 - うまく起動できない時は、一度ソフトを削除orアンインストールしてから新しく導入してください
 - メニューにある新規バージョン確認から、最新バージョンに更新可能なのか知ることができます。頻繁に仕様変更するので、できる限りサイン新バージョンにしてください。
 
-詳しい説明はこちらから
+### 詳しい説明はこちらから
 - [Yukis Army knifeの使用方法](https://github.com/yukisakura001/Yukis_Army_knife/wiki/Yukis-Army-knife-%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
+- [ツールの使い方](https://github.com/yukisakura001/Yukis_Army_knife/wiki/%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)(未完成)
 
 
 ## 旧解説サイト
@@ -68,14 +73,14 @@ https://yukisakura.notion.site/Yuki-s-Army-knife-8b11161af892436a9dd9cfa64724dec
 
 
 
-# 動作環境
+### 動作環境
 
 windows10及びwindows11でのみ動作
 
 
 
 
-# 注意
+## 注意
 
 コードの書き方やモジュール化などさっぱり理解していないところから始まったため、動けば良いの精神で作られています。そのためコードはかなり汚くて見にくいのでご了承ください。
 
