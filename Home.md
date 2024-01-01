@@ -73,7 +73,7 @@ https://yukisakura.notion.site/Yuki-s-Army-knife-8b11161af892436a9dd9cfa64724dec
 
 
 
-### 動作環境
+## 動作環境
 
 windows10及びwindows11でのみ動作
 
