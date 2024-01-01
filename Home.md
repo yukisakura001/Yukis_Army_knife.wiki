@@ -56,7 +56,8 @@ https://github.com/yukisakura001/Yukis_Army_knife/releases
 - うまく起動できない時は、一度ソフトを削除orアンインストールしてから新しく導入してください
 - メニューにある新規バージョン確認から、最新バージョンに更新可能なのか知ることができます。頻繁に仕様変更するので、できる限りサイン新バージョンにしてください。
 
-
+詳しい説明はこちらから
+- [Yukis Army knifeの使用方法](https://github.com/yukisakura001/Yukis_Army_knife/wiki/Yukis-Army-knife-%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
 
 
 ## 旧解説サイト
