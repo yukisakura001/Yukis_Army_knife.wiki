@@ -77,6 +77,10 @@ https://yukisakura.notion.site/Yuki-s-Army-knife-8b11161af892436a9dd9cfa64724dec
 
 windows10及びwindows11でのみ動作
 
+## Q&A
+
+[こちらから](https://github.com/yukisakura001/Yukis_Army_knife/wiki/%E4%B8%8D%E5%85%B7%E5%90%88%E3%83%BBQ&A)
+
 
 
 
