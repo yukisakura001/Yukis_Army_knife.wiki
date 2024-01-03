@@ -75,13 +75,19 @@ https://yukisakura.notion.site/Yuki-s-Army-knife-8b11161af892436a9dd9cfa64724dec
 
 ## 動作環境
 
-windows10及びwindows11でのみ動作
+windows10及びwindows11でのみ確認
 
 ## Q&A
 
 [こちらから](https://github.com/yukisakura001/Yukis_Army_knife/wiki/%E4%B8%8D%E5%85%B7%E5%90%88%E3%83%BBQ&A)
 
 
+
+## 作者情報
+
+[Twitter](https://twitter.com/yukisakura001)
+
+[youtube](https://www.youtube.com/@yukisakura_pc)
 
 
 ## 注意
